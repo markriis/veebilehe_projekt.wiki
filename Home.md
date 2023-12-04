@@ -1,5 +1,7 @@
 #  Tere tulemast meie veebilehe projekti wikisse!
 Meie lehe eesmärk on tutvustada tudengitele erinevaid toiduretsepte, mis oleksid nii maitsvad kui ka odavad ja lihtsad valmistada! Veebileht koosneb kodulehest, kokkade tuvustamislehest ja ka abinurga lehest.  
+  
+Veebileht on loodud meie tiimi poolt - Jaan Kristjan Kolk, Klaus Henrik Neeme, Mark Riispapp.
 
 # Lehed
 Kodulehel (index.html) on välja toodud kolm retsepti väga isuäratavate piltidega, millel saab peale vajutada lingil "Loe veel", et retsept avaneks ja kasutaja saab teada nii valmistamisjuhiseid kui ka koostisosi.
