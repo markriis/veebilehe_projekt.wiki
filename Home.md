@@ -18,6 +18,6 @@ Abinurga lehel (abinurk.html) on Astoni poolt kirjutatud tutvustus oma kokkamise
 |Skriptid|Skriptide kaust sisaldab kõiki projekti käigus loodud skripte.|
   
 # Tööjaotus  
-Klaus - 
+Klaus -   
 Jaan - Edasine pealehe CSS, üldine CSS, meist.html, osaliselt Wikit   
 Mark - Algne pealehe HTML ja CSS, skriptid  
