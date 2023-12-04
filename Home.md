@@ -16,3 +16,8 @@ Abinurga lehel (abinurk.html) on Astoni poolt kirjutatud tutvustus oma kokkamise
 |Pildid|Piltide kaust sisaldab pilte, mis meie veebilehel kasutuses on. Lisaks nenedele kasutame ka veebilehel onlain pilte.|
 |Stiilid|Stiilide kaust sisaldab kõiki meie veebilehe stiile. Stiilid on loodud nii, et neid oleks võimalikult kerge muuta. Kerge on üles leida soovitud veebilehe funktsiooni nime, näiteks "jalus" ja "päis".|
 |Skriptid|Skriptide kaust sisaldab kõiki projekti käigus loodud skripte.|
+
+# Tööjaotus  
+Klaus - 
+Jaan - 
+Mark - Algne pealehe HTML ja CSS, skriptid
