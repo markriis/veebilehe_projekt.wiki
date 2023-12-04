@@ -19,5 +19,5 @@ Abinurga lehel (abinurk.html) on Astoni poolt kirjutatud tutvustus oma kokkamise
   
 # Tööjaotus  
 Klaus - 
-Jaan -   
+Jaan - Edasine pealehe CSS, üldine CSS, meist.html, osaliselt Wikit   
 Mark - Algne pealehe HTML ja CSS, skriptid  
